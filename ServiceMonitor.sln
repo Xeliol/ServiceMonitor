@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ServiceMonitor", "ServiceMonitor\ServiceMonitor.vcxproj", "{9668EE13-21E0-4955-BB98-1C6EB2D4F583}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9668EE13-21E0-4955-BB98-1C6EB2D4F583}.Debug|x64.ActiveCfg = Debug|x64
+		{9668EE13-21E0-4955-BB98-1C6EB2D4F583}.Debug|x64.Build.0 = Debug|x64
+		{9668EE13-21E0-4955-BB98-1C6EB2D4F583}.Debug|x86.ActiveCfg = Debug|Win32
+		{9668EE13-21E0-4955-BB98-1C6EB2D4F583}.Debug|x86.Build.0 = Debug|Win32
+		{9668EE13-21E0-4955-BB98-1C6EB2D4F583}.Release|x64.ActiveCfg = Release|x64
+		{9668EE13-21E0-4955-BB98-1C6EB2D4F583}.Release|x64.Build.0 = Release|x64
+		{9668EE13-21E0-4955-BB98-1C6EB2D4F583}.Release|x86.ActiveCfg = Release|Win32
+		{9668EE13-21E0-4955-BB98-1C6EB2D4F583}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {56CF9B69-DF39-4FF9-B8E2-CD22F89FF1B6}
+	EndGlobalSection
+EndGlobal
